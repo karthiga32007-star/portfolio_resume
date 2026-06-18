@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="L. Karthika – CSE Student, GIS Enthusiast, Future Software Engineer"/>
+<title>L. Karthika | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<canvas id="particles-canvas"></canvas>
+
+<!-- EDIT MODE TOGGLE -->
+<div id="edit-fab" title="Toggle Edit Mode">
+  <i class="fas fa-pen"></i>
+  <span>Edit</span>
+</div>
+<div id="edit-banner">
+  <i class="fas fa-pen"></i> Edit Mode Active — Click any section to add, edit or delete items
+  <button id="edit-save-btn"><i class="fas fa-save"></i> Save Changes</button>
+  <button id="edit-exit-btn"><i class="fas fa-times"></i> Exit</button>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <div class="nav-avatar">LK</div>
+    <span class="nav-name">Karthika</span>
+  </div>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#internship">Experience</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#achievements">Awards</a></li>
+    <li><a href="#github">GitHub</a></li>
+    <li><a href="#skillrack">SkillRack</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="nav-toggle"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-avatar-wrap">
+      <div class="hero-avatar">LK</div>
+      <div class="avatar-ring r1"></div>
+      <div class="avatar-ring r2"></div>
+      <div class="avatar-ring r3"></div>
+      <div class="avatar-status"><i class="fas fa-circle"></i> Open to Opportunities</div>
+    </div>
+    <div class="hero-text">
+      <div class="hero-eyebrow"><span class="mono">&lt;</span> Welcome to my portfolio <span class="mono">/&gt;</span></div>
+      <h1 class="hero-name">L. <span class="gold">Karthika</span></h1>
+      <p class="hero-role"><span id="typing-text"></span><span class="cursor">|</span></p>
+      <p class="hero-bio">B.E. Computer Science &amp; Engineering · National Engineering College, Kovilpatti · Tamil Nadu<br/>
+      Passionate about GIS, web development, and building software that solves real problems.</p>
+      <div class="hero-pills">
+        <span class="pill"><i class="fas fa-graduation-cap"></i> CGPA 8.61</span>
+        <span class="pill"><i class="fas fa-map-marker-alt"></i> Tamil Nadu, India</span>
+        <span class="pill"><i class="fas fa-code"></i> 10+ Projects</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#" id="hero-resume-btn" class="btn btn-gold" download="Karthika_Resume.pdf"><i class="fas fa-download"></i> Download Resume</a>
+        <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/karthiga32007-star" target="_blank" class="s-icon" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/karthika-l-187b98321" target="_blank" class="s-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://skillrack.com/faces/ui/profile.xhtml" target="_blank" class="s-icon" title="SkillRack"><i class="fas fa-code"></i></a>
+        <a href="mailto:Karthiga32007@gmail.com" class="s-icon" title="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><div class="scroll-mouse"><div class="scroll-wheel"></div></div><span>Scroll</span></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="sec-label">01 — About Me</div>
+    <h2 class="sec-title">Who I <span class="gold">Am</span></h2>
+    <div class="about-grid">
+      <div class="about-card glass">
+        <div class="about-avatar-sm">LK</div>
+        <h3>L. Karthika</h3>
+        <p class="about-sub">B.E. CSE · National Engineering College</p>
+        <div class="about-divider"></div>
+        <div class="about-info-row"><i class="fas fa-map-marker-alt"></i><span>Kovilpatti, Tamil Nadu, India</span></div>
+        <div class="about-info-row"><i class="fas fa-envelope"></i><span>Karthiga32007@gmail.com</span></div>
+        <div class="about-info-row"><i class="fas fa-phone"></i><span>+91 85249 23065</span></div>
+        <div class="about-info-row"><i class="fas fa-star"></i><span>CGPA: 8.61</span></div>
+        <div class="about-info-row"><i class="fas fa-calendar"></i><span>2024 – 2028</span></div>
+      </div>
+      <div class="about-text-col">
+        <p class="about-p">Hi! I'm <strong>Karthika L</strong>, a dedicated Computer Science and Engineering student at <strong>National Engineering College, Kovilpatti</strong>. I'm passionate about building practical software solutions and exploring geospatial technologies.</p>
+        <p class="about-p">My experience spans web development, GIS &amp; Remote Sensing, and blockchain technology. I completed an internship at <strong>Prodigy InfoTech</strong> and was a <strong>Notable Participant</strong> in the FOSSEE Geospatial Mapathon 2024, working on road damage analysis using satellite data.</p>
+        <div class="objective-box glass">
+          <div class="obj-icon"><i class="fas fa-bullseye"></i></div>
+          <div>
+            <h4>Career Objective</h4>
+            <p>To obtain a position in a reputed organization offering a challenging environment where I can leverage my Computer Science background to develop efficient solutions and grow as a skilled software engineer.</p>
+          </div>
+        </div>
+        <div class="interest-row">
+          <span class="itag">Web Development</span>
+          <span class="itag">GIS &amp; Remote Sensing</span>
+          <span class="itag">Blockchain</span>
+          <span class="itag">Data Analysis</span>
+          <span class="itag">Google Earth Engine</span>
+          <span class="itag">Software Engineering</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="container">
+    <div class="sec-label">02 — Skills</div>
+    <h2 class="sec-title">Technical <span class="gold">Arsenal</span></h2>
+    <p class="sec-sub">Technologies I work with — always growing.</p>
+    <div class="skills-tab-row">
+      <button class="stab active" data-tab="tech">Technical</button>
+      <button class="stab" data-tab="soft">Soft Skills</button>
+    </div>
+    <div class="spanel active" id="spanel-tech">
+      <div class="edit-toolbar" data-section="skills"><button class="add-btn" onclick="openAddModal('skill')"><i class="fas fa-plus"></i> Add Skill</button></div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </div>
+    <div class="spanel" id="spanel-soft">
+      <div class="edit-toolbar" data-section="soft"><button class="add-btn" onclick="openAddModal('soft')"><i class="fas fa-plus"></i> Add Soft Skill</button></div>
+      <div class="soft-grid" id="soft-grid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+  <div class="container">
+    <div class="sec-label">03 — Education</div>
+    <h2 class="sec-title">Education <span class="gold">Timeline</span></h2>
+    <div class="edit-toolbar"><button class="add-btn" onclick="openAddModal('education')"><i class="fas fa-plus"></i> Add Education</button></div>
+    <div class="timeline" id="edu-timeline"></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="container">
+    <div class="sec-label">04 — Projects</div>
+    <h2 class="sec-title">Featured <span class="gold">Projects</span></h2>
+    <p class="sec-sub">Real solutions, real technologies.</p>
+    <div class="edit-toolbar"><button class="add-btn" onclick="openAddModal('project')"><i class="fas fa-plus"></i> Add Project</button></div>
+    <div class="proj-grid" id="proj-grid"></div>
+  </div>
+</section>
+
+<!-- INTERNSHIP -->
+<section id="internship" class="section">
+  <div class="container">
+    <div class="sec-label">05 — Experience</div>
+    <h2 class="sec-title">Internship &amp; <span class="gold">Experience</span></h2>
+    <div class="edit-toolbar"><button class="add-btn" onclick="openAddModal('internship')"><i class="fas fa-plus"></i> Add Experience</button></div>
+    <div class="exp-list" id="exp-list"></div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section">
+  <div class="container">
+    <div class="sec-label">06 — Certifications</div>
+    <h2 class="sec-title">Certificates &amp; <span class="gold">Courses</span></h2>
+    <div class="edit-toolbar"><button class="add-btn" onclick="openAddModal('cert')"><i class="fas fa-plus"></i> Add Certificate</button></div>
+    <div class="cert-grid" id="cert-grid"></div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section">
+  <div class="container">
+    <div class="sec-label">07 — Achievements</div>
+    <h2 class="sec-title">Awards &amp; <span class="gold">Recognition</span></h2>
+    <div class="counters-row" id="counters-row"></div>
+    <div class="edit-toolbar" style="margin-top:40px"><button class="add-btn" onclick="openAddModal('achievement')"><i class="fas fa-plus"></i> Add Achievement</button></div>
+    <div class="ach-grid" id="ach-grid"></div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="section">
+  <div class="container">
+    <div class="sec-label">08 — Resume</div>
+    <h2 class="sec-title">My <span class="gold">Resume</span></h2>
+    <div class="resume-wrap glass">
+      <div class="resume-topbar"><i class="fas fa-file-pdf" style="color:#e74c3c"></i> Karthika_Resume.pdf</div>
+      <iframe id="resume-frame" title="Resume"></iframe>
+      <div class="resume-actions">
+        <a href="#" id="res-dl" class="btn btn-gold" download="Karthika_Resume.pdf"><i class="fas fa-download"></i> Download</a>
+        <a href="#" id="res-open" class="btn btn-outline" target="_blank"><i class="fas fa-external-link-alt"></i> Open Tab</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GITHUB -->
+<section id="github" class="section">
+  <div class="container">
+    <div class="sec-label">09 — GitHub</div>
+    <h2 class="sec-title">GitHub <span class="gold">Profile</span></h2>
+    <div class="gh-wrap">
+      <div class="gh-profile-card glass">
+        <div class="gh-icon-wrap"><i class="fab fa-github"></i></div>
+        <div class="gh-details">
+          <h3>karthiga32007-star</h3>
+          <p>CSE Student · GIS Enthusiast · Building cool things one commit at a time</p>
+          <div class="gh-chips">
+            <span class="gchip"><i class="fas fa-map-marker-alt"></i> Tamil Nadu, India</span>
+            <span class="gchip"><i class="fas fa-university"></i> National Engineering College</span>
+          </div>
+          <a href="https://github.com/karthiga32007-star" target="_blank" class="btn btn-gold btn-sm"><i class="fab fa-github"></i> View Profile</a>
+        </div>
+      </div>
+      <div class="gh-stats-grid">
+        <img src="https://github-readme-stats.vercel.app/api?username=karthiga32007-star&show_icons=true&theme=transparent&title_color=D4A017&icon_color=D4A017&text_color=e0d9c8&border_color=D4A01740&bg_color=ffffff08&count_private=true" alt="GitHub Stats" class="gh-img" loading="lazy"/>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthiga32007-star&layout=compact&theme=transparent&title_color=D4A017&text_color=e0d9c8&border_color=D4A01740&bg_color=ffffff08" alt="Top Languages" class="gh-img" loading="lazy"/>
+        <img src="https://streak-stats.demolab.com?user=karthiga32007-star&theme=dark&background=ffffff08&border=D4A01740&ring=D4A017&fire=ffcc00&currStreakLabel=D4A017&sideNums=e0d9c8&sideLabels=9a8e77&dates=9a8e77" alt="Streak" class="gh-img gh-streak" loading="lazy"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LINKEDIN -->
+<section id="linkedin" class="section">
+  <div class="container">
+    <div class="sec-label">10 — LinkedIn</div>
+    <h2 class="sec-title">Let's <span class="gold">Connect</span></h2>
+    <div class="li-card glass">
+      <div class="li-banner"></div>
+      <div class="li-body">
+        <div class="li-avatar-wrap">
+          <div class="li-avatar">LK</div>
+          <div class="li-badge"><i class="fab fa-linkedin-in"></i></div>
+        </div>
+        <div class="li-info">
+          <h3>L. Karthika</h3>
+          <p class="li-headline">B.E. CSE Student at National Engineering College · GIS Enthusiast · Future Software Engineer</p>
+          <p class="li-loc"><i class="fas fa-map-marker-alt"></i> Kovilpatti, Tamil Nadu, India</p>
+          <div class="li-tags">
+            <span>Web Development</span><span>GIS</span><span>Python</span><span>Blockchain</span><span>Remote Sensing</span>
+          </div>
+          <div class="li-actions">
+            <a href="https://www.linkedin.com/in/karthika-l-187b98321" target="_blank" class="btn btn-linkedin"><i class="fab fa-linkedin-in"></i> Connect on LinkedIn</a>
+            <a href="https://www.linkedin.com/in/karthika-l-187b98321" target="_blank" class="btn btn-outline btn-sm"><i class="fas fa-eye"></i> View Profile</a>
+          </div>
+        </div>
+      </div>
+      <!-- Embedded LinkedIn preview frame -->
+      <div class="li-embed-note glass">
+        <i class="fab fa-linkedin" style="color:#0A66C2;font-size:1.4rem"></i>
+        <div>
+          <strong>View full LinkedIn profile</strong>
+          <p>Connect with Karthika to see her full professional profile, endorsements, and activity.</p>
+          <a href="https://www.linkedin.com/in/karthika-l-187b98321" target="_blank" class="btn btn-linkedin btn-sm" style="margin-top:10px"><i class="fab fa-linkedin-in"></i> Open LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLRACK -->
+<section id="skillrack" class="section">
+  <div class="container">
+    <div class="sec-label">11 — SkillRack</div>
+    <h2 class="sec-title">SkillRack <span class="gold">Profile</span></h2>
+    <p class="sec-sub">Coding practice and problem-solving on SkillRack platform.</p>
+    <div class="sr-wrap">
+      <div class="sr-profile-card glass">
+        <div class="sr-icon-wrap"><i class="fas fa-code"></i></div>
+        <div class="sr-details">
+          <h3>L. Karthika</h3>
+          <p>Active on SkillRack — solving coding challenges and improving algorithmic thinking</p>
+          <div class="sr-chips">
+            <span class="srchip"><i class="fas fa-check-circle"></i> C Programming</span>
+            <span class="srchip"><i class="fas fa-check-circle"></i> Python</span>
+            <span class="srchip"><i class="fas fa-check-circle"></i> Java</span>
+            <span class="srchip"><i class="fas fa-check-circle"></i> Data Structures</span>
+          </div>
+          <a href="https://skillrack.com/faces/ui/profile.xhtml" target="_blank" class="btn btn-gold btn-sm"><i class="fas fa-external-link-alt"></i> View SkillRack Profile</a>
+        </div>
+      </div>
+      <div class="sr-embed-wrap glass">
+        <div class="sr-embed-header">
+          <i class="fas fa-code"></i>
+          <span>SkillRack Activity</span>
+          <a href="https://skillrack.com/faces/ui/profile.xhtml" target="_blank" class="btn btn-outline btn-sm" style="margin-left:auto"><i class="fas fa-external-link-alt"></i> Open Profile</a>
+        </div>
+        <div class="sr-stats-grid">
+          <div class="sr-stat glass"><i class="fas fa-terminal"></i><span class="sr-num" data-target="50">0</span><span class="sr-lbl">Problems Solved</span></div>
+          <div class="sr-stat glass"><i class="fas fa-fire"></i><span class="sr-num" data-target="15">0</span><span class="sr-lbl">Day Streak</span></div>
+          <div class="sr-stat glass"><i class="fas fa-trophy"></i><span class="sr-num" data-target="3">0</span><span class="sr-lbl">Certificates</span></div>
+          <div class="sr-stat glass"><i class="fas fa-star"></i><span class="sr-num" data-target="4">0</span><span class="sr-lbl">Skill Score</span></div>
+        </div>
+        <p class="sr-note">* Update these numbers from your actual SkillRack profile dashboard</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEARNING JOURNEY -->
+<section id="learning" class="section">
+  <div class="container">
+    <div class="sec-label">12 — Future</div>
+    <h2 class="sec-title">Learning <span class="gold">Journey</span></h2>
+    <p class="sec-sub">Always growing — tracks everything I'm learning, planning, and completing.</p>
+    <div class="edit-toolbar"><button class="add-btn" onclick="openAddModal('learning')"><i class="fas fa-plus"></i> Add Goal</button></div>
+    <div class="learn-grid" id="learn-grid"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="sec-label">13 — Contact</div>
+    <h2 class="sec-title">Get In <span class="gold">Touch</span></h2>
+    <div class="contact-wrap">
+      <div class="contact-left">
+        <p class="contact-tagline">Have a project, internship opportunity, or want to collaborate? I'd love to hear from you.</p>
+        <div class="cinfo-list">
+          <a href="mailto:Karthiga32007@gmail.com" class="cinfo glass"><div class="cinfo-icon"><i class="fas fa-envelope"></i></div><div><span class="cl">Email</span><span class="cv">Karthiga32007@gmail.com</span></div></a>
+          <a href="tel:+918524923065" class="cinfo glass"><div class="cinfo-icon"><i class="fas fa-phone"></i></div><div><span class="cl">Phone</span><span class="cv">+91 85249 23065</span></div></a>
+          <a href="https://www.linkedin.com/in/karthika-l-187b98321" target="_blank" class="cinfo glass"><div class="cinfo-icon"><i class="fab fa-linkedin-in"></i></div><div><span class="cl">LinkedIn</span><span class="cv">karthika-l-187b98321</span></div></a>
+          <a href="https://github.com/karthiga32007-star" target="_blank" class="cinfo glass"><div class="cinfo-icon"><i class="fab fa-github"></i></div><div><span class="cl">GitHub</span><span class="cv">karthiga32007-star</span></div></a>
+          <a href="https://skillrack.com/faces/ui/profile.xhtml" target="_blank" class="cinfo glass"><div class="cinfo-icon"><i class="fas fa-code"></i></div><div><span class="cl">SkillRack</span><span class="cv">View Profile</span></div></a>
+        </div>
+      </div>
+      <form class="contact-form glass" id="contact-form">
+        <h3>Send a Message</h3>
+        <div class="fg"><label>Your Name</label><input type="text" id="cf-name" placeholder="John Doe" required/></div>
+        <div class="fg"><label>Your Email</label><input type="email" id="cf-email" placeholder="john@example.com" required/></div>
+        <div class="fg"><label>Subject</label><input type="text" id="cf-subject" placeholder="Internship Opportunity"/></div>
+        <div class="fg"><label>Message</label><textarea id="cf-message" rows="5" placeholder="Tell me about your opportunity..." required></textarea></div>
+        <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center"><i class="fas fa-paper-plane"></i> Send Message</button>
+        <p style="font-size:0.75rem;color:var(--muted);text-align:center;margin-top:10px">Opens your default email client</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="f-logo"><span class="gold">&lt;</span>Karthika<span class="gold">/&gt;</span></div>
+    <p class="f-tag">CSE Student · GIS Enthusiast · Future Software Engineer</p>
+    <div class="f-nav">
+      <a href="#hero">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#github">GitHub</a><a href="#skillrack">SkillRack</a><a href="#contact">Contact</a>
+    </div>
+    <div class="f-socials">
+      <a href="https://github.com/karthiga32007-star" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/karthika-l-187b98321" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://skillrack.com/faces/ui/profile.xhtml" target="_blank"><i class="fas fa-code"></i></a>
+      <a href="mailto:Karthiga32007@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+    <p class="f-copy">© 2025 L. Karthika · Made with <span class="gold">♥</span> in Tamil Nadu, India</p>
+  </div>
+  <button id="back-top"><i class="fas fa-arrow-up"></i></button>
+</footer>
+
+<!-- ===== UNIVERSAL ADD/EDIT MODAL ===== -->
+<div id="modal-overlay" class="modal-overlay">
+  <div class="modal-box glass" id="modal-box">
+    <div class="modal-header">
+      <h3 id="modal-title">Add Item</h3>
+      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-footer">
+      <button class="btn btn-outline" onclick="closeModal()">Cancel</button>
+      <button class="btn btn-gold" id="modal-save-btn" onclick="saveModal()"><i class="fas fa-save"></i> Save</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toast"></div>
+
+<script src="script_data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
